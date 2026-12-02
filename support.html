@@ -1,94 +1,85 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Support – Layoutify</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Support – Layoutify</title>
+<style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      color: #222;
-      background: #fff;
-      max-width: 760px;
-      margin: 0 auto;
-      padding: 40px 24px 80px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #f9f9fb;
+      color: #1c1c1e;
       line-height: 1.7;
     }
-    h1 { font-size: 2rem; margin-bottom: 8px; }
-    .subtitle { color: #888; font-size: 1rem; margin-bottom: 40px; }
-    h2 { font-size: 1.15rem; margin: 32px 0 10px; color: #111; }
-    p, li { font-size: 1rem; color: #444; }
-    ul { padding-left: 20px; }
-    li { margin-bottom: 6px; }
-    a { color: #0066cc; }
-    .contact-box {
-      background: #f5f5f7;
-      border-radius: 12px;
-      padding: 24px;
-      margin-top: 16px;
+
+    header {
+      background: #ffffff;
+      border-bottom: 1px solid #e5e5ea;
+      padding: 24px 20px;
+      text-align: center;
     }
-    .contact-box p { margin-bottom: 8px; }
-    hr { border: none; border-top: 1px solid #eee; margin: 40px 0; }
-  </style>
+
+    header h1 { font-size: 1.6rem; font-weight: 700; }
+    header p  { font-size: 0.9rem; color: #6e6e73; margin-top: 4px; }
+
+    main {
+      max-width: 720px;
+      margin: 40px auto;
+      padding: 0 20px 60px;
+    }
+
+    section { margin-bottom: 36px; }
+
+    h2 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #1c1c1e;
+      margin-bottom: 10px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #e5e5ea;
+    }
+
+    p  { font-size: 0.95rem; color: #3a3a3c; margin-bottom: 10px; }
+    ul { padding-left: 20px; }
+    li { font-size: 0.95rem; color: #3a3a3c; margin-bottom: 6px; }
+
+    .highlight-box {
+      background: #f2f2f7;
+      border-left: 4px solid #007aff;
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin-bottom: 10px;
+    }
+
+    .highlight-box p { margin: 0; }
+
+    footer {
+      text-align: center;
+      font-size: 0.8rem;
+      color: #aeaeb2;
+      padding: 24px 20px;
+      border-top: 1px solid #e5e5ea;
+    }
+
+    a { color: #007aff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .btn{display:inline-block;background:#007aff;color:#fff;text-decoration:none;padding:12px 22px;border-radius:10px;font-weight:600;margin-top:6px}
+    a{color:#007aff}
+</style>
 </head>
 <body>
-
-  <h1>Support</h1>
-  <p class="subtitle">Layoutify – Collage Maker &amp; Photo Editor</p>
-
-  <p>
-    Need help with Layoutify? We're here to assist you. Browse the topics below or
-    reach out to us directly.
-  </p>
-
-  <h2>Frequently Asked Questions</h2>
-
-  <h2 style="font-size:1rem; margin-top:20px;">How do I create a collage?</h2>
-  <p>
-    Open the app, tap <strong>New Collage</strong>, select your photos from the library,
-    choose a layout template, and customize to your liking. Tap the export button to save
-    or share your collage.
-  </p>
-
-  <h2 style="font-size:1rem; margin-top:20px;">Can I edit individual photos in a collage?</h2>
-  <p>
-    Yes. Tap any photo inside the collage frame to enter edit mode. You can adjust brightness,
-    contrast, crop, rotate, and apply filters.
-  </p>
-
-  <h2 style="font-size:1rem; margin-top:20px;">Where are my saved collages stored?</h2>
-  <p>
-    All collages are saved directly to your device's photo library. Layoutify does not
-    upload or store your images on any server.
-  </p>
-
-  <h2 style="font-size:1rem; margin-top:20px;">The app crashes or won't open. What should I do?</h2>
-  <ul>
-    <li>Restart the app and try again.</li>
-    <li>Make sure your iOS is up to date.</li>
-    <li>Delete and reinstall the app (your photos in the system library are unaffected).</li>
-    <li>If the issue persists, contact us below.</li>
-  </ul>
-
-  <h2 style="font-size:1rem; margin-top:20px;">How do I request a refund for a purchase?</h2>
-  <p>
-    Purchases are processed by Apple. To request a refund, visit
-    <a href="https://reportaproblem.apple.com" target="_blank">reportaproblem.apple.com</a>.
-  </p>
-
-  <h2>Contact Us</h2>
-  <div class="contact-box">
-    <p>Have a question not covered above? Send us an email and we'll get back to you.</p>
-    <p><strong>Email:</strong> <a href="mailto:dh8985311@gmail.com">dh8985311@gmail.com</a></p>
-    <p style="font-size:0.9rem; color:#888;">We typically respond within 1–2 business days.</p>
-  </div>
-
-  <hr />
-  <p style="font-size:0.85rem; color:#aaa; text-align:center;">
-    © 2026 Layoutify. All rights reserved. ·
-    <a href="privacy.html" style="color:#aaa;">Privacy Policy</a>
-  </p>
-
+<header><h1>Layoutify Support</h1><p>We're here to help</p></header>
+<main>
+<section><h2>Contact us</h2><p>For help, bug reports or feature requests, email us. We usually reply within 2 business days.</p><a class="btn" href="mailto:minhhai12anqb@gmail.com?subject=Layoutify%20Support">Email Support</a></section>
+<section><h2>FAQ</h2>
+<p><strong>How do I create a collage?</strong><br>Open the app, tap New Collage, pick your photos, choose a layout and customize it. Tap export to save or share.</p>
+<p><strong>Where are my collages stored?</strong><br>In your device's photo library. Your photos are processed on your device and not uploaded to our servers.</p>
+<p><strong>The app crashes or won't open.</strong><br>Restart the app, update iOS, or reinstall it (photos in your library are unaffected). If it persists, email us your iOS version, device model and what happened.</p>
+<p><strong>How do I restore or refund a purchase?</strong><br>Use Restore Purchases in the app's settings. Refunds are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p></section>
+<section><h2>Legal</h2><p><a href="privacy.html">Privacy Policy</a></p></section>
+</main>
+<footer>&copy; 2026 Layoutify. All rights reserved.</footer>
 </body>
 </html>
